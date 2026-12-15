@@ -495,11 +495,11 @@
     background: #d8b66a; color: #0b1730; font: inherit; font-weight: 700; }
   @media (max-width: 560px) { #analise-digital fieldset { grid-template-columns: 1fr; } }
 </style>
-<section hidden id="analise-digital" aria-labelledby="analise-digital-titulo">
+<section id="analise-digital" aria-labelledby="analise-digital-titulo">
   <h2 id="analise-digital-titulo">Solicite uma análise gratuita da sua presença digital.</h2>
   <form method="post" action="/captacao.php" aria-describedby="analise-digital-aviso">
-    <p id="analise-digital-aviso">Usaremos seus dados para avaliar sua presença digital e, com sua autorização, entrar em contato por e-mail.</p>
-    <fieldset disabled>
+    <p id="analise-digital-aviso">Usaremos seus dados para avaliar sua presença digital e, com sua autorização, entrar em contato por e-mail. Para solicitar acesso, correção ou exclusão dos seus dados, use o <a href="#contato">canal de contato da ML Marketing Digital</a>.</p>
+    <fieldset>
     <label>Nome do responsável <input name="responsavel" required maxlength="120" autocomplete="name"></label>
     <label>Nome da empresa <input name="empresa" required maxlength="150" autocomplete="organization"></label>
     <label>E-mail <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
@@ -587,5 +587,6 @@
 
     <!-- Scripts -->
     <script src="script.js"></script>
+    <script src="/captacao.js" defer></script>
 </body>
 </html>
