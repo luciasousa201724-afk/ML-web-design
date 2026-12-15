@@ -480,6 +480,51 @@
     </section>
 
     <!-- 10. CTA Final -->
+<style>
+  #analise-digital { background: #0b1730; color: #fff; padding: clamp(1rem, 4vw, 2.5rem); }
+  #analise-digital form, #analise-digital h2 { max-width: 52rem; margin-inline: auto; }
+  #analise-digital h2 { color: inherit; }
+  #analise-digital fieldset { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; border: 0; padding: 0; margin: 0; }
+  #analise-digital input:not([type=checkbox]), #analise-digital select {
+    display: block; box-sizing: border-box; width: 100%; min-height: 44px; padding: .5rem;
+    border: 1px solid #d8b66a; border-radius: .35rem; background: #fff; color: #0b1730; font: inherit;
+  }
+  #analise-digital label:last-child { grid-column: 1 / -1; }
+  #analise-digital input[type=checkbox] { accent-color: #d8b66a; }
+  #analise-digital button { margin-top: 1rem; min-height: 44px; padding: .5rem 1rem; border: 0; border-radius: .35rem;
+    background: #d8b66a; color: #0b1730; font: inherit; font-weight: 700; }
+  @media (max-width: 560px) { #analise-digital fieldset { grid-template-columns: 1fr; } }
+</style>
+<section hidden id="analise-digital" aria-labelledby="analise-digital-titulo">
+  <h2 id="analise-digital-titulo">Solicite uma análise gratuita da sua presença digital.</h2>
+  <form method="post" action="/captacao.php" aria-describedby="analise-digital-aviso">
+    <p id="analise-digital-aviso">Usaremos seus dados para avaliar sua presença digital e, com sua autorização, entrar em contato por e-mail.</p>
+    <fieldset disabled>
+    <label>Nome do responsável <input name="responsavel" required maxlength="120" autocomplete="name"></label>
+    <label>Nome da empresa <input name="empresa" required maxlength="150" autocomplete="organization"></label>
+    <label>E-mail <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+    <label>WhatsApp <input name="whatsapp" type="tel" required maxlength="30" autocomplete="tel"></label>
+    <label>Segmento da empresa <input name="segmento" required maxlength="120"></label>
+    <label>Possui site?
+      <select name="possuiSite" required>
+        <option value="">Selecione</option><option value="sim">Sim</option><option value="nao">Não</option>
+      </select>
+    </label>
+    <label>Serviço de interesse
+      <select name="servico" required>
+        <option value="">Selecione</option>
+        <option>Criação de site</option><option>Gestão de redes sociais</option>
+        <option>Tráfego pago</option><option>Identidade visual</option><option>Outro / quero orientação</option>
+      </select>
+    </label>
+    <label><input name="consentimento" type="checkbox" value="sim" required> Autorizo a ML Marketing Digital a entrar em contato comigo por e-mail para fins comerciais.</label>
+    </fieldset>
+    <div hidden aria-hidden="true"><input type="text" name="confirmacao_site" autocomplete="off" tabindex="-1"></div>
+    <button type="submit" disabled>Solicitar análise gratuita</button>
+      <p id="captacao-status" role="status"></p>
+  </form>
+</section>
+
     <section id="contato" class="cta-section section-padding">
         <div class="container">
             <div class="cta-box glass-card reveal-up text-center">
